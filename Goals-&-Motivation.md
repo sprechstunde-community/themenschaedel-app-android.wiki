@@ -11,15 +11,19 @@ Both roles share the same UI with a few differences
  * the user can save his platform preference (on which platform he wishes to hear the podcast)
  * anonym can only read and see but not write (for example: save preferences)
 
-## Basic UI
+## UI
 The basic UI is implemented (please refer to ... for the visual representation and a more detailed explanation)
- * login page
- * register page
  * podcast overview
  * episode details page
  * topic page
    * list page
    * draw page
+
+# Goals for version 2.0
+## Basic UI
+The basic UI is implemented (please refer to ... for the visual representation and a more detailed explanation)
+ * login page
+ * register page
  * profile 
  *  wiki
    * boys page
