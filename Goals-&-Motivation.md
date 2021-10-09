@@ -26,6 +26,6 @@ The basic UI is implemented (please refer to ... for the visual representation a
  * register page
  * profile 
  *  wiki
-   * boys page
-   * guests page
-   * ad page
+    * boys page
+    * guests page
+    * ad page
