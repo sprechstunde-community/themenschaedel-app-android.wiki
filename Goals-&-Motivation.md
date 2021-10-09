@@ -9,6 +9,8 @@ In the first vision the user should be able to:
 
 * see episodes and their corresponding topics
 * filter the episodes by title & date
+* search for episodes by title
+* search for topics & subtopics by title
 
 ## UI
 The basic UI is implemented (please refer to ... for the visual representation and a more detailed explanation)
