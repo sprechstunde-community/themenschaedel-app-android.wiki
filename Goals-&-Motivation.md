@@ -11,6 +11,11 @@ In the first vision the user should be able to:
 * filter the episodes by title & date
 * search for episodes by title
 * search for topics & subtopics by title
+* see topics and their corresponding episodes
+* have a profile with a picture, a name and a password
+* have 2 different users: Anonym & User with different rights
+* draw a random episode 
+* configurate the random drawer with (hosts, length & commercial) 
 
 ## UI
 The basic UI is implemented (please refer to ... for the visual representation and a more detailed explanation)
